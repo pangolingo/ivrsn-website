@@ -1,26 +1,17 @@
 <!doctype html>
-<!--[if lt IE 7]>      <html lang="en" class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
-<!--[if IE 7]>         <html lang="en" class="no-js lt-ie9 lt-ie8"> <![endif]-->
-<!--[if IE 8]>         <html lang="en" class="no-js lt-ie9"> <![endif]-->
-<!--[if gt IE 8]><!-->
 <html lang="en" class="no-js">
-  <!--<![endif]-->
-
   <head>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <meta charset="utf-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
-    <title>{{ title | default("Dave Iverson, Web Developer") }}</title>
-    <meta
-      name="description"
-      content="{{ description | default("Dave Iverson is a web developer in Minnesota. He does front-end programming and user experience design. He has done work for clients like WWE, Bing, the Minnesota DPS, and Rudolph's Ribs.") }}"
-    />
+    <title>{{ title }}</title>
+    <meta name="description" content="{{ description }}" />
     <meta
       name="keywords"
       content="dave iverson, ivrsn, minneapolis, st paul, rochester, minnesota, front end, web developer, user experience, greer"
     />
-    <meta name="viewport" content="width=device-width" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="thumbnail" content="http://www.ivrsn.com/img/bg_tile.jpg" />
 
     <link rel="apple-touch-icon" sizes="57x57" href="/touch-icon-114.png" />
@@ -30,14 +21,8 @@
 
     <meta property="twitter:card" content="summary" />
     <meta property="twitter:url" content="http://www.ivrsn.com/" />
-    <meta
-      property="twitter:title"
-      content="{{ title | default("Dave Iverson, Web Developer") }}"
-    />
-    <meta
-      property="twitter:description"
-      content="{{ description | default("Dave Iverson is a web developer in Minnesota. He does front-end programming and user experience design. He has done work for clients like WWE, Bing, the Minnesota DPS, and Rudolph's Ribs.") }}"
-    />
+    <meta property="twitter:title" content="{{ title }}" />
+    <meta property="twitter:description" content="{{ description }}" />
     <meta
       property="twitter:image"
       content="http://www.ivrsn.com/img/bg_tile.jpg"
@@ -47,14 +32,8 @@
     <meta property="og:site_name" content="Dave Iverson, Web Developer" />
     <meta property="og:image" content="http://www.ivrsn.com/img/bg_tile.jpg" />
     <meta property="og:url" content="http://www.ivrsn.com/" />
-    <meta
-      property="og:title"
-      content="{{ title | default("Dave Iverson, Web Developer") }}"
-    />
-    <meta
-      property="og:description"
-      content="{{ description | default("Dave Iverson is a web developer in Minnesota. He does front-end programming and user experience design. He has done work for clients like WWE, Bing, the Minnesota DPS, and Rudolph's Ribs.") }}"
-    />
+    <meta property="og:title" content="{{ title }}" />
+    <meta property="og:description" content="{{ description }}" />
 
     <!-- fonts -->
     <link
