@@ -1,0 +1,131 @@
+---
+layout: base.njk
+title: Dave Iverson, Web Developer
+---
+
+{# Projects #}
+{% for project in projects %}
+  <!-- {{ project.title }} -->
+  <section class="red work" {% if loop.first %}id="work"{% endif %}>
+    <div class="h4">Work <span class="border"></span></div>
+    <h3>{{ project.title }}</h3>
+    <p>{{ project.description | safe }}</p>
+    <ul class="project-skills">
+      {% for skill in project.skills -%}
+        <li class="project-skill">{{ skill }}</li>
+      {% endfor -%}
+    </ul>
+  </section>
+  <!-- /{{ project.title }} -->
+{% endfor %}
+
+<section id="about" class="red">
+  <h3>About <span class="border"></span></h3>
+  <img
+    src="img/me.jpg"
+    alt="Photo of Dave"
+    class="photoPortrait"
+    width="180"
+    height="180"
+  />
+  <p>
+    I'm a web developer with a focus on the front-end. But I've got experience
+    doing everything from UX to accessibility testing to backend programming and
+    Linux server configuration. I love crafting a pleasant user experience. I'm
+    happy when I'm writing code, riding a bike, or reading a good cyberpunk
+    novel. Raised in Taiwan, I'm now living in Rochester, Minnesota.
+  </p>
+
+  <h4>Skills</h4>
+  <div class="listColumns twoColumn">
+    <ul>
+      <li>Front-End Web Development</li>
+      <li>User Experience Design</li>
+      <li>Mobile UI Design</li>
+      <li>Information Architecture</li>
+      <li>HTML & CSS</li>
+      <li>JavaScript & TypeScript</li>
+      <li>PHP</li>
+      <li>React Native</li>
+      <li>Angular</li>
+      <li>Amazon Web Services</li>
+      <li>HTML Emails</li>
+      <li>Serverless</li>
+    </ul>
+    <ul>
+      <li>Ruby (and Ruby on Rails)</li>
+      <li>MySQL, PostgreSQL and other databases</li>
+      <li>Flash & Actionscript</li>
+      <li>WordPress</li>
+      <li>ExpressionEngine</li>
+      <li>Adobe Suite</li>
+      <li>Accessibility</li>
+      <li>Testing</li>
+      <li>Node.js</li>
+      <li>Auth and identity</li>
+      <li>GraphQL</li>
+    </ul>
+  </div>
+
+  <h4 class="noTopPadding">Clients</h4>
+  <div class="listColumns twoColumn">
+    <ul>
+      <li>Dubai Department of Tourism</li>
+      <li>Pear Therapeutics</li>
+      <li>ZenKey</li>
+      <li>Embodied</li>
+      <li>Microsoft Bing</li>
+      <li>WWE</li>
+      <li>Hammer Made</li>
+      <li>Minnesota Department of Public Safety</li>
+      <li>Tr&egrave;s Jolie Salon</li>
+      <li>Wischermann Partners</li>
+      <li>EVO Payments International</li>
+    </ul>
+    <ul>
+      <li>ReacHIRE</li>
+      <li>Hackensack Meridian Health</li>
+      <li>Toyota Research Institute</li>
+      <li>Outfront Media</li>
+      <li>New York City Transit</li>
+      <li>Charter Communications</li>
+      <li>ActiveHealth Management</li>
+      <li>Bader Development</li>
+      <li>States Manufacturing</li>
+      <li>Rudolph's Ribs</li>
+      <li>Hatchet Lake Lodge</li>
+      <li>SuccessFactors</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact" class="red">
+  <h3>Contact <span class="border"></span></h3>
+
+  <ul class="alignedList">
+    <li>
+      <span class="left">Email: </span
+      ><span class="right"
+        ><a href="mailto:dave@ivrsn.com">dave@ivrsn.com</a></span
+      >
+    </li>
+    <li>
+      <span class="left">LinkedIn: </span
+      ><span class="right"
+        ><a href="http://lnkd.in/WWr7zS">Dave Iverson</a></span
+      >
+    </li>
+    <li>
+      <span class="left">GitHub: </span
+      ><span class="right"
+        ><a href="https://github.com/pangolingo">pangolingo</a></span
+      >
+    </li>
+    <li>
+      <span class="left">Resume: </span
+      ><span class="right"
+        ><a href="pdf/dave-iverson-resume.pdf">Download PDF</a></span
+      >
+    </li>
+  </ul>
+</section>

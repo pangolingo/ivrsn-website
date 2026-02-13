@@ -1,0 +1,168 @@
+[
+  {
+    "title": "ZenKey",
+    "url": "https://myzenkey.com/",
+    "description": "<a href=\"https://myzenkey.com/\">ZenKey</a> is a single-sign-on app and service created by Verizon, T-Mobile, and AT&T. My team helped them build out their microservices architecture and create a variety of tools and experiences. We built a self-service registration and configuration center for third-party developers who want to integrate ZenKey into their products. We built SDKs and provided support to developers as they integrated the SDKs into their apps and websites.",
+    "skills": [
+      "Angular",
+      "Node.js",
+      "Amazon Web Services",
+      "Kubernetes",
+      "Java",
+      "Java Spring Boot",
+      "Python",
+      "Passport.js",
+      "OpenID Connect",
+      "PHP",
+      "PostgreSQL",
+      "DynamoDB",
+      "Stripe",
+      "Forest Admin",
+      "HTML + Sass"
+    ]
+  },
+  {
+    "title": "Embodied Moxie",
+    "url": "https://embodied.com/",
+    "description": "<a href=\"https://embodied.com/\">Moxie</a> is a social learning robot that helps kids build their confidence and skills. I helped support the parent app experience. My team built an iOS app and APIs to support it. Using the app, parents can log in, link a robot to their account, give missions to their kids, and track their child's progress.",
+    "skills": [
+      "Ruby on Rails",
+      "MQTT",
+      "Google App Engine",
+      "Google Cloud IoT",
+      "iOS",
+      "QR codes"
+    ]
+  },
+  {
+    "title": "Hackensack Meridian Health",
+    "url": "https://www.hackensackmeridianhealth.org/",
+    "description": "I worked with <a href=\"https://www.hackensackmeridianhealth.org/\">HMH</a> to update their HMH Well patient app. We replaced two codebases with a single React Native codebase. We updated the app's user experience and built reusable components to be shared by future apps. Then we integrated with native MyChart libraries: building bridge code and enabling transitions between React and native views.",
+    "skills": [
+      "React Native",
+      "iOS",
+      "Objective C",
+      "Android",
+      "Java",
+      "Epic MyChart"
+    ]
+  },
+  {
+    "title": "ReacHIRE",
+    "url": "https://www.reachire.com/",
+    "description": "<a href=\"https://www.reachire.com/\">ReacHIRE</a> helps coach and train women as they return to work after an absence. They needed admin tools to manage their users and guides. They also needed a stunning interface for women to focus on their goals, review resources from their guides, and track their progress.",
+    "skills": ["Ruby on Rails", "Forest Admin", "HTML + Sass", "JavaScript"]
+  },
+  {
+    "title": "Pear Therapeutics",
+    "url": "https://peartherapeutics.com/",
+    "description": "My team embedded with the <a href=\"https://peartherapeutics.com/\">Pear</a> team to build apps for clinical trials. These prescription apps use cognitive behavioral therapy to treat patients. The SHUTi (now <a href=\"https://www.somryst.com/\">Somryst</a>) app is FDA-approved to treat insomnia. We built the cross-platform app in React Native to enable dynamic loading of JavaScript bundles and content.",
+    "skills": ["React Native", "iOS", "Android", "QMS for medical devices"]
+  },
+  {
+    "title": "Toyota Research Institute",
+    "url": "https://www.tri.global/",
+    "description": "<a href=\"https://www.tri.global/\">Toyota</a> was working on a special presentation involving robots, 360-degree video, and sports. They needed my team's help pulling it all together and crafting a story to present to their audience. We researched the latest techniques for storytelling using panoramic video, maps, and telepresence, presenting our concepts and demos to Toyota.",
+    "skills": [
+      "Mapbox",
+      "360° video",
+      "Telepresence",
+      "Video hotspots",
+      "Live streaming"
+    ]
+  },
+  {
+    "title": "Outfront Media / Metropolitan Transit Authority / New York City Transit",
+    "url": "https://www.outfrontmedia.com/",
+    "description": "I worked with <a href=\"https://www.outfrontmedia.com/\">Outfront Media</a> and New York's transit authority to build software for interactive wayfinding kiosks in subway stations. Tourists can use maps to plan trips and regular riders can see when their train will arrive.",
+    "skills": [
+      "React",
+      "HTML + Sass",
+      "Google Places",
+      "Broadsign OOH ad platform",
+      "GTFS data and APIs"
+    ]
+  },
+  {
+    "title": "Dubai Fitness Challenge",
+    "url": "https://www.dubaifitnesschallenge.com/",
+    "description": "The <a href=\"https://www.dubaifitnesschallenge.com/\">Emirate of Dubai holds a challenge</a> every year, encouraging citizens to exercise 30 minutes every day for 30 days. My team built the official iOS app, Android app, and website that help users find fitness events, form teams to compete in leaderboards and track their workouts.",
+    "skills": [
+      "Node.js",
+      "Sequelize ORM",
+      "PostgreSQL",
+      "Amazon Web Services",
+      "GraphQL",
+      "React"
+    ]
+  },
+  {
+    "title": "My Active Health Digital Coach",
+    "url": "https://www.activehealth.com/",
+    "description": "I worked with <a href=\"https://www.activehealth.com/\">ActiveHealth Management</a>, a subsidiary of <a href=\"https://www.aetna.com/\">Aetna</a>, to build a new digital health coaching platform. It allows insurance members to learn how to improve their health. Users compete to earn badges and points by completing quizzes, videos, recipes, and articles.",
+    "skills": [
+      "Ruby on Rails",
+      "MySQL",
+      "HTML + Sass",
+      "JavaScript",
+      "Amazon Web Services"
+    ]
+  },
+  {
+    "title": "WWE",
+    "url": "https://www.wwe.com/superstars/damien-sandow",
+    "description": "My team designed and built emails for <a href=\"https://www.wwe.com/superstars/damien-sandow\">WWE's</a> weekly events like RAW and Smackdown, international newsletters in multiple languages, and promotional one-offs for conventions, DVDs, and the WWE Network.",
+    "skills": [
+      "Responsive HTML emails",
+      "Middleman static site generator",
+      "Litmus email testing",
+      "MJML email framework",
+      "Photoshop scripting"
+    ]
+  },
+  {
+    "title": "WME|IMG Speakers",
+    "description": "WME/IMG Speakers represents hundreds of celebrities. Through their website, users can find and book the perfect speaker for their event. I worked with IMG Speakers now (WME/IMG Speakers) to migrate their website to Drupal, keeping content in sync with a CRM.",
+    "skills": [
+      "Drupal",
+      "HTML + Sass",
+      "WordPress",
+      "SQL Server",
+      "Microsoft Azure",
+      "Amazon Web Services"
+    ]
+  },
+  {
+    "title": "Careers at Bing",
+    "description": "I worked with Microsoft Bing to improve their recruiting process. My team collaborated with Jobs2Web (now <a href=\"http://www.successfactors.com\">SuccessFactors</a>) to make the Careers website more useful and engaging.",
+    "skills": [
+      "HTML + CSS",
+      "JavaScript",
+      "Custom media player",
+      "QA",
+      "Information architecture"
+    ]
+  },
+  {
+    "title": "Hammer Made Shirts",
+    "description": "Hammer Made is a Minnesota-based store that sells high-quality limited-run shirts. They wanted to create an online presence and start selling shirts over the internet. My team designed and built a content-managed website and e-commerce store using WordPress.",
+    "skills": [
+      "WordPress (custom theme)",
+      "WooCommerce",
+      "PHP",
+      "Content + asset creation",
+      "Information architecture",
+      "HTML emails"
+    ]
+  },
+  {
+    "title": "Très Jolie Salon",
+    "description": "I helped this Minneapolis hair salon retire their old Flash site and replace it with a highly interactive mobile-friendly modern website.",
+    "skills": ["HTML + CSS", "Custom CMS", "PHP", "HTML emails", "SEO"]
+  },
+  {
+    "title": "Renodis Telecom Management",
+    "description": "Renodis is an outsourced telecom management company. They hired my team to create a brand, a marketing strategy, and a web presence. We analyzed the competition and created something that stood out from the crowd of generic telecom identities. We used motion graphics and interactive infographics to explain what Renodis can do.",
+    "skills": ["UI design", "HTML + CSS", "WordPress"]
+  }
+]
