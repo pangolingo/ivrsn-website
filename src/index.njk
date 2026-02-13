@@ -8,8 +8,8 @@ description: Dave Iverson is a web developer in Minnesota. He does front-end pro
 {% for project in projects %}
   <!-- {{ project.title }} -->
   <section class="red work" {% if loop.first %}id="work"{% endif %}>
-    <div class="h4">Work <span class="border"></span></div>
-    <h3>{{ project.title }}</h3>
+    <div class="work__supertitle">Work <span class="title-border"></span></div>
+    <h2 class="work__title">{{ project.title }}</h2>
     <p>{{ project.description | safe }}</p>
     <ul class="project-skills">
       {% for skill in project.skills -%}
@@ -21,7 +21,7 @@ description: Dave Iverson is a web developer in Minnesota. He does front-end pro
 {% endfor %}
 
 <section id="about" class="red">
-  <h3>About <span class="border"></span></h3>
+  <h2 class="section__title">About <span class="title-border"></span></h2>
   <img
     src="img/me.jpg"
     alt="Photo of Dave"
@@ -37,7 +37,7 @@ description: Dave Iverson is a web developer in Minnesota. He does front-end pro
     novel. Raised in Taiwan, I'm now living in Rochester, Minnesota.
   </p>
 
-  <h4>Skills</h4>
+  <h3 class="subsection__title">Skills</h3>
   <div class="listColumns twoColumn">
     <ul>
       <li>Front-End Web Development</li>
@@ -68,7 +68,7 @@ description: Dave Iverson is a web developer in Minnesota. He does front-end pro
     </ul>
   </div>
 
-  <h4 class="noTopPadding">Clients</h4>
+  <h3 class="subsection__title noTopPadding">Clients</h3>
   <div class="listColumns twoColumn">
     <ul>
       <li>Dubai Department of Tourism</li>
@@ -101,7 +101,7 @@ description: Dave Iverson is a web developer in Minnesota. He does front-end pro
 </section>
 
 <section id="contact" class="red">
-  <h3>Contact <span class="border"></span></h3>
+  <h2 class="section__title">Contact <span class="title-border"></span></h2>
 
   <ul class="alignedList">
     <li>

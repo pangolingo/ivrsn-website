@@ -77,7 +77,11 @@ h3,
 h4,
 h5,
 h6,
-nav {
+nav,
+.section__title,
+.subsection__title,
+.work__supertitle,
+.work_title {
   font-family: "Old Standard TT", serif;
 }
 .h1,
@@ -91,7 +95,11 @@ h2,
 h3,
 h4,
 h5,
-h6 {
+h6,
+.section__title,
+.subsection__title,
+.work__supertitle,
+.work_title {
   margin: 1.6em 0;
   padding: 0;
   color: hsl(55deg 100% 69%);
@@ -128,26 +136,24 @@ p,
 ul {
   margin: 1.6em 0;
 }
-h3 {
+.section__title,
+.work__title {
   font-size: 2.6rem;
   letter-spacing: 0.1em;
   margin-bottom: 0.5em;
 }
-.h3 .border,
-.h4 .border,
-h3 .border,
-h4 .border {
+.title-border {
   display: block;
   border-bottom: 1px solid hsl(55deg 100% 69%);
   width: 20%;
   margin: 0.5em auto 0;
 }
-.h4,
-h4 {
+.work__supertitle,
+.subsection__title {
   font-size: 1.6rem;
   margin-bottom: 0.5em;
 }
-.work h3 {
+.work__title {
   margin-top: 0.5em;
 }
 .noTopPadding {
@@ -249,21 +255,21 @@ header {
   align-items: center;
   justify-content: flex-end;
 }
-header h1 {
+header .site-title {
   font-size: 3.6rem;
   margin-top: 0.5em;
 }
-header h1 .sub {
+header .site-title .sub {
   display: block;
 }
-header h1 .sub1 {
+header .site-title .sub1 {
   font-size: 1.4rem;
 }
-header h1 .sub2 {
+header .site-title .sub2 {
   margin: 0.6em -0.2em 0.6em 0;
   letter-spacing: 0.2em;
 }
-header h1 .sub3 {
+header .site-title .sub3 {
   font-size: 2rem;
 }
 header .logo {
