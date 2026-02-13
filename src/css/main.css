@@ -374,3 +374,12 @@ section.red a:hover {
     page-break-after: avoid;
   }
 }
+
+/* Error page styles */
+.error-page header {
+  display: none;
+}
+
+.error-page footer a[href="#top"] {
+  display: none;
+}
